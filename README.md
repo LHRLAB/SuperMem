@@ -1,6 +1,6 @@
 # SuperMem
 
-SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents
+Official resources of **"SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents"**. Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan. **ICLR 2027** \[[paper](https://arxiv.org/abs/xxxx.xxxxx)\].
 
 ## Overview
 
@@ -65,11 +65,14 @@ This runs SuperMem with the configuration in [`configs/supermem.json`](configs/s
 If you find this work is helpful for your research, please cite:
 
 ```bibtex
-@article{luo2026supermem,
-  title={SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents},
-  author={Luo, Haoran and Zhu, Yifan and Zhu, Mohan and Xue, Kaiwen and Hao, Fangyu and Feng, Yu and Luu, Anh Tuan},
-  journal={arXiv preprint},
-  year={2026}
+@misc{luo2026supermem,
+      title={SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents}, 
+      author={Haoran Luo and Yifan Zhu and Mohan Zhu and Kaiwen Xue and Fangyu Hao and Yu Feng and Luu Anh Tuan},
+      year={2026},
+      eprint={2612.51000},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2612.51000}, 
 }
 ```
 
