@@ -1,6 +1,6 @@
 # SuperMem
 
-Official resources of **"SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents"**. Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan. **ICLR 2027** \[[paper](https://arxiv.org/abs/xxxx.xxxxx)\].
+Official resources of **"SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents"**. Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng, Luu Anh Tuan. **ICLR 2027** \[[paper](https://arxiv.org/abs/2612.51000)\].
 
 ## Overview
 
